@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Aryan Raj | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+body{
+    background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+    color:white;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.5);
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    margin:0 20px;
+    text-decoration:none;
+    font-weight:500;
+} 
+nav a:hover{
+    color:#38bdf8;
+    text-decoration:underline;
+}
+
+/* Header */
+header{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Profile Image */
+.profile-pic{
+    width:200px;
+    height:200px;
+    display:block;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:center;
+    border:4px solid #38bdf8;
+    box-shadow:0 0 20px rgba(56,189,248,0.6);
+    margin-bottom:20px;
+}
+
+@media (max-width:480px){
+    .profile-pic{
+        width:140px;
+        height:140px;
+    }
+}
+
+header h1{
+    font-size:3.5rem;
+}
+header p{
+    margin-top:10px;
+    font-size:1.3rem;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:black;
+    border:none;
+    border-radius:25px;
+    font-weight:bold;
+    cursor:pointer;
+}
+.btn:hover{
+    background:#0ea5e9;
+    transform:scale(1.05);
+}
+
+/* Sections */
+section{
+    padding:80px 10%;
+}
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    margin:20px 0;
+    backdrop-filter:blur(10px);
+}
+.certificate-img{
+    width:100%;
+    max-width:450px;
+    display:block;
+    margin:20px auto;
+    border-radius:12px;
+    border:3px solid #38bdf8;
+    box-shadow:0 0 15px rgba(56,189,248,0.6);
+}
+
+.skills span{
+    display:inline-block;
+    background:#38bdf8;
+    color:black;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:8px;
+    font-weight:500;
+}
+
+/* Contact */
+input,textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+}
+
+/* Footer */
+footer{
+    background:#020617;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body onload="welcome()">
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+</nav>
+
+<header>
+    <img src="aryan2.jpg" alt="Aryan Raj" class="profile-pic" loading="lazy">
+    <h1>Aryan Raj</h1>
+    <p>Creative Student | Web Developer</p>
+    <button class="btn" onclick="scrollDown()">Explore More</button>
+</header>
+
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am Aryan Raj, a passionate student learning web development and programming.
+            I love creating clean, attractive and user-friendly websites.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <div class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>C Programming</span>
+            <span>GitHub</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="card">
+        <h2>Projects</h2>
+        <p>✔ Mini Calculator (C)</p>
+        <p>✔ Responsive Portfolio Website</p>
+        <p>✔ Pattern Printing Programs</p>
+        <p>✔ Tic-Tac-Toe</p>
+    </div>
+</section>
+
+<section id="certificates">
+    <div class="card">
+        <h2>Certificates</h2> 
+
+        <!-- Web Certificate -->
+        <a href="web_certificate.jpg" target="_blank">
+            <img src="web_certificate.jpg"
+                 alt="Web Development Certificate"
+                 class="certificate-img">
+        </a>
+
+        <!-- C Certificate -->
+        <a href="c_certificate.jpg" target="_blank">
+            <img src="c_certificate.jpg"
+                 alt="C Programming Certificate"
+                 class="certificate-img">
+        </a>
+    </div>
+</section>
+
+
+
+
+<section id="contact">
+    <div class="card">
+        <h2>Contact Me</h2>
+        <input type="text" id="name" placeholder="Your Name">
+        <textarea id="msg" placeholder="Your Message"></textarea>
+        <button class="btn" onclick="send()">Send Message</button>
+    </div>
+</section>
+
+<footer>
+    <footer>
+    <p>© 2025 Aryan Raj | All Rights Reserved</p>
+
+    <p>
+        <a href="https://github.com/aryanraj-creator"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-link">
+            <!-- GitHub Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
+                 width="18" height="18">
+                <path fill="currentColor"
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54
+                2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+                0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49
+                -2.69-.94-.09-.23-.48-.94-.82-1.13-.28
+                -.15-.68-.52-.01-.53.63-.01 1.08.58
+                1.23.82.72 1.21 1.87.87 2.33.66.07-.52
+                .28-.87.51-1.07-1.78-.2-3.64-.89-3.64
+                -3.95 0-.87.31-1.59.82-2.15-.08-.2
+                -.36-1.02.08-2.12 0 0 .67-.21 2.2.82
+                .64-.18 1.32-.27 2-.27.68 0 1.36.09
+                2 .27 1.53-1.04 2.2-.82 2.2-.82.44
+                1.1.16 1.92.08 2.12.51.56.82 1.27.82
+                2.15 0 3.07-1.87 3.75-3.65 3.95.29.25
+                .54.73.54 1.48 0 1.07-.01 1.93-.01
+                2.2 0 .21.15.46.55.38A8.013 8.013 0
+                0016 8c0-4.42-3.58-8-8-8z"/>
+            </svg>
+            GitHub
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/aryan-raj-580596277/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="social-link">
+            <!-- LinkedIn Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                 width="18" height="18">
+                <path fill="currentColor"
+                d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6
+                S0 4.88 0 3.5 1.12 1 2.5 1
+                4.98 2.12 4.98 3.5zM0 8h5v16H0z
+                M8 8h4.7v2.2h.1c.7-1.2 2.4-2.5
+                4.9-2.5 5.2 0 6.1 3.4 6.1 7.8
+                V24H19V16.3c0-1.9 0-4.4-2.7-4.4
+                -2.7 0-3.1 2.1-3.1 4.3V24H8z"/>
+            </svg>
+            LinkedIn
+        </a>
+    </p>
+</footer>
+
+</footer>
+
+<script>
+function welcome(){
+    setTimeout(()=>{
+        alert("Welcome to Aryan Raj's Portfolio ✨");
+    },800);
+}
+function scrollDown(){
+    document.getElementById("about").scrollIntoView({behavior:"smooth"});
+}
+function send(){
+    let n=document.getElementById("name").value;
+    let m=document.getElementById("msg").value;
+    if(n==""||m==""){
+        alert("Please fill all details");
+    }else{
+        alert("Thank you "+n+"! Message sent 🚀");
+    }
+}
+</script>
+
+</body>
+</html>
